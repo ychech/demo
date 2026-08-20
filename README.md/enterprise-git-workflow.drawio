@@ -1,0 +1,996 @@
+<mxfile host="Electron" agent="Codex" compressed="false" pages="9">
+  <diagram id="git-local-remote" name="01 Git 是什么：本地与远程">
+    <mxGraphModel dx="1885" dy="2048" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="lr0" />
+        <mxCell id="lr1" parent="lr0" />
+        <mxCell id="lr-title" parent="lr1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#172B4D;" value="Git 是什么：先讲清本地与远程" vertex="1">
+          <mxGeometry height="44" width="850" x="140" y="-285" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-subtitle" parent="lr1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontColor=#5E6C84;" value="Git 是分布式版本控制系统：记录代码历史、创建分支、合并变更；即使没有网络，本地也能提交和查看完整历史。" vertex="1">
+          <mxGeometry height="30" width="1400" x="80" y="-230" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-key" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;strokeWidth=2;fontColor=#0D47A1;fontSize=15;align=left;spacingLeft=16;" value="关键区别：&lt;b&gt;Git 是工具和仓库模型&lt;/b&gt;；&lt;b&gt;GitHub / Gitee / GitLab 是远程托管与团队协作平台&lt;/b&gt;，它们不是 Git 本身。" vertex="1">
+          <mxGeometry height="58" width="1650" x="80" y="-180" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-local-a" parent="lr1" style="swimlane;html=1;horizontal=1;startSize=30;rounded=0;fillColor=#F7F9FC;swimlaneFillColor=#FFFFFF;strokeColor=#AAB7C4;fontColor=#172B4D;fontSize=14;fontStyle=1;align=left;spacingLeft=12;" value="开发者 A · 本地电脑" vertex="1">
+          <mxGeometry height="420" width="705" x="160" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="lra-work" parent="lr-local-a" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#7A869A;strokeWidth=2;fontColor=#172B4D;fontSize=15;fontStyle=1;" value="工作区&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;Working Directory&lt;br&gt;正在编辑的文件&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="145" x="25" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="lra-stage" parent="lr-local-a" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=15;fontStyle=1;" value="暂存区&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#7A4E00&quot;&gt;Staging Area/index&lt;br&gt;选择本次要提交的修改&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="170" x="240" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="lra-repo" parent="lr-local-a" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=15;fontStyle=1;" value="本地仓库&lt;br&gt;&lt;font style=&quot;font-size: 11px;&quot;&gt;&lt;span style=&quot;color: rgb(255, 0, 0);&quot;&gt;.git 目录&lt;/span&gt;&lt;br&gt;提交 / 分支 / Tag / 完整历史&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="145" x="495" y="130.5" as="geometry" />
+        </mxCell>
+        <mxCell id="lra-note" parent="lr-local-a" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;" value="本地操作：edit → add → commit&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;commit 只写入本地仓库，不会自动上传到远程&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="610" x="25" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="lra-add" edge="1" parent="lr-local-a" source="lra-work" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontStyle=1;fontSize=11;" target="lra-stage" value="git add">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lra-commit" edge="1" parent="lr-local-a" source="lra-stage" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontStyle=1;fontSize=11;" target="lra-repo" value="git commit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pdy-3pcqJlS46iAlmJgj-1" parent="lr-local-a" style="image;html=1;image=img/lib/clip_art/computers/MacBook_128x128.png" value="" vertex="1">
+          <mxGeometry height="80" width="80" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-0" parent="lr-local-a" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" value="" vertex="1">
+          <mxGeometry height="30" width="41.35" x="25" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-1" parent="lr-local-a" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" value="" vertex="1">
+          <mxGeometry height="42" width="52.89" x="240" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-3" parent="lr-local-a" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" value="" vertex="1">
+          <mxGeometry height="30" width="37.3" x="495" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-remote" parent="lr1" style="swimlane;html=1;horizontal=1;startSize=36;rounded=0;fillColor=#F3F8FF;swimlaneFillColor=#FFFFFF;strokeColor=#64B5F6;strokeWidth=2;fontColor=#0D47A1;fontSize=14;fontStyle=1;align=left;spacingLeft=12;" value="远程 Git 仓库 · 团队共享" vertex="1">
+          <mxGeometry height="330" width="880" x="960" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-github" parent="lr-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#B0BEC5;fontColor=#172B4D;fontSize=13;" value="&lt;img src=&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiMxODE3MTciIHJvbGU9ImltZyIgdmlld0JveD0iMCAwIDI0IDI0Ij48dGl0bGU+R2l0SHViPC90aXRsZT48cGF0aCBkPSJNMTIgLjI5N2MtNi42MyAwLTEyIDUuMzczLTEyIDEyIDAgNS4zMDMgMy40MzggOS44IDguMjA1IDExLjM4NS42LjExMy44Mi0uMjU4LjgyLS41NzcgMC0uMjg1LS4wMS0xLjA0LS4wMTUtMi4wNC0zLjMzOC43MjQtNC4wNDItMS42MS00LjA0Mi0xLjYxQzQuNDIyIDE4LjA3IDMuNjMzIDE3LjcgMy42MzMgMTcuN2MtMS4wODctLjc0NC4wODQtLjcyOS4wODQtLjcyOSAxLjIwNS4wODQgMS44MzggMS4yMzYgMS44MzggMS4yMzYgMS4wNyAxLjgzNSAyLjgwOSAxLjMwNSAzLjQ5NS45OTguMTA4LS43NzYuNDE3LTEuMzA1Ljc2LTEuNjA1LTIuNjY1LS4zLTUuNDY2LTEuMzMyLTUuNDY2LTUuOTMgMC0xLjMxLjQ2NS0yLjM4IDEuMjM1LTMuMjItLjEzNS0uMzAzLS41NC0xLjUyMy4xMDUtMy4xNzYgMCAwIDEuMDA1LS4zMjIgMy4zIDEuMjMuOTYtLjI2NyAxLjk4LS4zOTkgMy0uNDA1IDEuMDIuMDA2IDIuMDQuMTM4IDMgLjQwNSAyLjI4LTEuNTUyIDMuMjg1LTEuMjMgMy4yODUtMS4yMy42NDUgMS42NTMuMjQgMi44NzMuMTIgMy4xNzYuNzY1Ljg0IDEuMjMgMS45MSAxLjIzIDMuMjIgMCA0LjYxLTIuODA1IDUuNjI1LTUuNDc1IDUuOTIuNDIuMzYuODEgMS4wOTYuODEgMi4yMiAwIDEuNjA2LS4wMTUgMi44OTYtLjAxNSAzLjI4NiAwIC4zMTUuMjEuNjkuODI1LjU3QzIwLjU2NSAyMi4wOTIgMjQgMTcuNTkyIDI0IDEyLjI5N2MwLTYuNjI3LTUuMzczLTEyLTEyLTEyIi8+PC9zdmc+&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;br&gt;&lt;b&gt;GitHub&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;国际开源生态&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="145" x="25" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-gitee" parent="lr-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#EF9A9A;fontColor=#B71C1C;fontSize=13;" value="&lt;img src=&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNDNzFEMjMiIHJvbGU9ImltZyIgdmlld0JveD0iMCAwIDI0IDI0Ij48dGl0bGU+R2l0ZWU8L3RpdGxlPjxwYXRoIGQ9Ik0xMS45ODQgMEExMiAxMiAwIDAgMCAwIDEyYTEyIDEyIDAgMCAwIDEyIDEyIDEyIDEyIDAgMCAwIDEyLTEyQTEyIDEyIDAgMCAwIDEyIDBhMTIgMTIgMCAwIDAtLjAxNiAwem02LjA5IDUuMzMzYy4zMjggMCAuNTkzLjI2Ni41OTIuNTkzdjEuNDgyYS41OTQuNTk0IDAgMCAxLS41OTMuNTkySDkuNzc3Yy0uOTgyIDAtMS43NzguNzk2LTEuNzc4IDEuNzc4djUuNjNjMCAuMzI3LjI2Ni41OTIuNTkzLjU5Mmg1LjYzYy45ODIgMCAxLjc3OC0uNzk2IDEuNzc4LTEuNzc4di0uMjk2YS41OTMuNTkzIDAgMCAwLS41OTItLjU5M2gtNC4xNWEuNTkyLjU5MiAwIDAgMS0uNTkyLS41OTJ2LTEuNDgyYS41OTMuNTkzIDAgMCAxIC41OTMtLjU5Mmg2LjgxNWMuMzI3IDAgLjU5My4yNjUuNTkzLjU5MnYzLjQwOGE0IDQgMCAwIDEtNCA0SDUuOTI2YS41OTMuNTkzIDAgMCAxLS41OTMtLjU5M1Y5Ljc3OGE0LjQ0NCA0LjQ0NCAwIDAgMSA0LjQ0NS00LjQ0NGg4LjI5NloiLz48L3N2Zz4=&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;br&gt;&lt;b&gt;Gitee&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;国内代码托管&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="145" x="190" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-gitlab" parent="lr-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#FFB74D;fontColor=#9A3412;fontSize=13;" value="&lt;img src=&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGZpbGw9IiNGQzZEMjYiIHJvbGU9ImltZyIgdmlld0JveD0iMCAwIDI0IDI0Ij48dGl0bGU+R2l0TGFiPC90aXRsZT48cGF0aCBkPSJtMjMuNjAwNCA5LjU5MjctLjAzMzctLjA4NjJMMjAuMy45ODE0YS44NTEuODUxIDAgMCAwLS4zMzYyLS40MDUuODc0OC44NzQ4IDAgMCAwLS45OTk3LjA1MzkuODc0OC44NzQ4IDAgMCAwLS4yOS40Mzk5bC0yLjIwNTUgNi43NDhINy41Mzc1bC0yLjIwNTctNi43NDhhLjg1NzMuODU3MyAwIDAgMC0uMjktLjQ0MTIuODc0OC44NzQ4IDAgMCAwLS45OTk3LS4wNTM3Ljg1ODUuODU4NSAwIDAgMC0uMzM2Mi40MDQ5TC40MzMyIDkuNTAxNWwtLjAzMjUuMDg2MmE2LjA2NTcgNi4wNjU3IDAgMCAwIDIuMDExOSA3LjAxMDVsLjAxMTMuMDA4Ny4wMy4wMjEzIDQuOTc2IDMuNzI2NCAyLjQ2MiAxLjg2MzMgMS40OTk1IDEuMTMyMWExLjAwODUgMS4wMDg1IDAgMCAwIDEuMjE5NyAwbDEuNDk5NS0xLjEzMjEgMi40NjE5LTEuODYzMyA1LjAwNi0zLjc0ODkuMDEyNS0uMDFhNi4wNjgyIDYuMDY4MiAwIDAgMCAyLjAwOTQtNy4wMDN6Ii8+PC9zdmc+&quot; style=&quot;width:40px;height:40px;&quot;&gt;&lt;br&gt;&lt;b&gt;GitLab&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;云端或企业私有部署&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="155" x="355" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-remote-repo" parent="lr-remote" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=15;fontStyle=1;" value="远程仓库 origin&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#0D47A1&quot;&gt;提交 · 分支 · Tag&lt;br&gt;团队共同认可的同步点&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="285" x="555" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-services" parent="lr-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;align=left;spacingLeft=12;" value="平台额外提供：账号与权限 · Pull/Merge Request · Code Review · Issue · CI/CD · 制品与发布" vertex="1">
+          <mxGeometry height="52" width="815" x="25" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-not-folder" parent="lr-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFF4E5;strokeColor=#FFB74D;fontColor=#7A4E00;fontSize=12;align=left;spacingLeft=12;" value="远程仓库不是“云端文件夹”，而是另一份 Git 仓库；它保存提交对象、分支和 Tag，而不是自动同步你工作区里的每一次文件修改。" vertex="1">
+          <mxGeometry height="42" width="815" x="25" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-push" edge="1" parent="lr1" source="lra-repo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=3;fontColor=#0D47A1;fontStyle=1;fontSize=12;exitX=1;exitY=0.35;entryX=0;entryY=0.35;" target="lr-remote-repo" value="git push&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;发布本地提交&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="484.76" />
+              <mxPoint x="890" y="484.76" />
+              <mxPoint x="890" y="320.06" />
+              <mxPoint x="1515.06" y="320.06" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lr-fetch" edge="1" parent="lr1" source="lr-remote-repo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#5E35B1;strokeWidth=3;fontColor=#4527A0;fontStyle=1;fontSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="lra-work" value="git clone/pull&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;获取远程提交并整合&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1657.57" y="30" />
+              <mxPoint x="260" y="30" />
+              <mxPoint x="260" y="460.57" />
+              <mxPoint x="257.57" y="460.57" />
+            </Array>
+            <mxPoint x="988.7694117647063" y="262.88" as="sourcePoint" />
+            <mxPoint x="580" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lr-collab-title" parent="lr1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" value="团队协作时，代码如何流转" vertex="1">
+          <mxGeometry height="32" width="420" x="155" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-step1" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;fontColor=#0D47A1;fontSize=14;" value="1&lt;br&gt;&lt;b&gt;clone&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;首次把远程仓库完整复制到本地&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="155" y="1145" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-step2" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#81C784;fontColor=#1B5E20;fontSize=14;" value="2&lt;br&gt;&lt;b&gt;edit + add + commit&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;修改和提交发生在本地，不依赖网络&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="455" y="1145" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-step3" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;fontColor=#0D47A1;fontSize=14;" value="3&lt;br&gt;&lt;b&gt;push&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;将本地新提交发送到远程分支&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="755" y="1145" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-step4" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#FFB74D;fontColor=#7A4E00;fontSize=14;" value="4&lt;br&gt;&lt;b&gt;PR / MR + Review&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;在平台上评审，通过后合并远程分支&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="270" x="1055" y="1145" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-step5" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EDE7F6;strokeColor=#9575CD;fontColor=#4527A0;fontSize=14;" value="5&lt;br&gt;&lt;b&gt;fetch / pull&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;其他开发者把远程新提交同步到本地&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="300" x="1355" y="1145" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-se12" edge="1" parent="lr1" source="lr-step1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="lr-step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-se23" edge="1" parent="lr1" source="lr-step2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="lr-step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-se34" edge="1" parent="lr1" source="lr-step3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="lr-step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-se45" edge="1" parent="lr1" source="lr-step4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="lr-step5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-compare-git" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontSize=14;align=left;spacingLeft=15;" value="&lt;b&gt;Git 负责&lt;/b&gt;&lt;br&gt;本地版本历史 · 分支与合并 · 提交对象 · 本地/远程仓库同步协议" vertex="1">
+          <mxGeometry height="72" width="735" x="80" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-compare-platform" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=14;align=left;spacingLeft=15;" value="&lt;b&gt;GitHub / Gitee / GitLab 负责&lt;/b&gt;&lt;br&gt;在线托管 · 账号权限 · PR/MR 评审 · Issue · CI/CD · 团队治理" vertex="1">
+          <mxGeometry height="72" width="735" x="1000" y="-110" as="geometry" />
+        </mxCell>
+        <mxCell id="lr-footer" parent="lr1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;fontStyle=1;align=left;spacingLeft=15;" value="记忆方式：commit = 保存到本地历史；push = 发布到远程；fetch = 只下载远程历史；pull = fetch 后再 merge/rebase；clone = 首次复制完整仓库。" vertex="1">
+          <mxGeometry height="58" width="1500" x="160" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-2" parent="lr1" style="shape=image;verticalLabelPosition=bottom;labelBackgroundColor=default;verticalAlign=top;aspect=fixed;imageAspect=0;image=data:image/png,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;" value="" vertex="1">
+          <mxGeometry height="55" width="55" x="80" y="-285" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-7" edge="1" parent="lr1" source="lr-remote-repo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#FFB570;strokeWidth=3;fontColor=#4527A0;fontStyle=1;fontSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" value="git fetch&lt;br&gt;只下载远程更新到【本地仓库】，不动工作区、不自动合并">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1657.57" y="140" />
+              <mxPoint x="730" y="140" />
+            </Array>
+            <mxPoint x="2130.0000000000005" y="423" as="sourcePoint" />
+            <mxPoint x="730" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-9" edge="1" parent="lr1" style="endArrow=classic;html=1;rounded=0;strokeWidth=4;strokeColor=#FF66B3;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="727.5" y="178.57" as="sourcePoint" />
+            <mxPoint x="262.5" y="178.57" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-11" connectable="0" parent="ftRnZY8BWDz4WPAYXJzc-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;git merge&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;合并分支，&lt;/span&gt;&lt;/font&gt;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;【工作区 + 暂存区】&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.106" y="4" as="geometry">
+            <mxPoint y="-29" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-12" parent="lr1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="只是把远程数据拷贝到你的本地仓库，相当于：&lt;span style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; line-height: 24px; text-align: left; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;把远程最新版本下载回来放着，等你手动处理&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="690" x="910" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-14" parent="lr1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;li style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; line-height: 24px; text-align: left; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;&lt;font&gt;合并成功：直接更新&lt;span style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;工作区文件&lt;/span&gt;，同时更新本地仓库&lt;/font&gt;&lt;/li&gt;&lt;font&gt;&lt;br&gt;&lt;/font&gt;&lt;li style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; line-height: 24px; text-align: left; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;&lt;font&gt;发生冲突：&lt;span style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;工作区文件被修改，里面会出现&lt;code style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, monospace; line-height: 24px; display: inline; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;&amp;lt;&amp;lt;&amp;lt;&amp;lt;&amp;lt;&amp;lt;&lt;/code&gt;冲突标记&lt;/span&gt;，需要你手动改文件，再 add、commit 完成合并。&lt;/font&gt;&lt;/li&gt;" vertex="1">
+          <mxGeometry height="30" width="380" x="322.5" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-16" parent="lr1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;code style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, &amp;quot;Liberation Mono&amp;quot;, &amp;quot;Courier New&amp;quot;, monospace; font-size: 16px; line-height: 24px; text-align: left; display: inline; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;git pull = git fetch + git merge&lt;/code&gt; 两条命令合二为一" vertex="1">
+          <mxGeometry height="42" width="470" x="760" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-18" parent="lr1" style="text;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;提交 PR/MR 请求：意思是：&lt;strong style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: 400; font-stretch: normal; line-height: 24px; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; color: rgb(0, 0, 0); text-align: left; white-space: normal; display: inline; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;请求把我这个功能分支，合并到远程 main 主分支，需要同事审核&lt;/strong&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="52" width="800" x="1050" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-19" parent="lr1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;p data-pm-slice=&quot;1 1 []&quot;&gt;&lt;b&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;Code Review 代码评审&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p&gt;同事 / 负责人在网页看你的全部改动：&lt;/p&gt;&lt;p&gt;1、有问题：网页写评论指出 bug，你回到本地修改，再次commit+git push；PR 页面会自动更新你的新提交，不用新建 PR。&lt;/p&gt;&lt;p&gt;2、没问题：评审点击Approve批准通过。&lt;/p&gt;&lt;p&gt;&lt;font style=&quot;font-size: 19px;&quot;&gt;网页端执行合并 Merge&lt;/font&gt;&lt;/p&gt;&lt;p&gt;评审在网页点合并按钮，这件事发生在【远程仓库服务器】上！&lt;/p&gt;" vertex="1">
+          <mxGeometry height="220" width="880" x="1480" y="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="ftRnZY8BWDz4WPAYXJzc-20" edge="1" parent="lr1" source="ftRnZY8BWDz4WPAYXJzc-18" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0.005;entryY=0.452;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.121;exitY=0.974;exitDx=0;exitDy=0;exitPerimeter=0;" target="ftRnZY8BWDz4WPAYXJzc-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1170" y="1570" as="sourcePoint" />
+            <mxPoint x="1220" y="1520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I81OBzuy29ajOeQ8suK_-0" parent="lr1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;h2 data-slate-fragment=&quot;JTVCJTdCJTIyY2hpbGRyZW4lMjIlM0ElNUIlN0IlMjJ0ZXh0JTIyJTNBJTIyJUU0JUJCJTgwJUU0JUI5JTg4JUU2JTgzJTg1JUU1JTg2JUI1JUU0JUI4JThEJUU5JTlDJTgwJUU4JUE2JTgxJTIwUFIlMjAlRTglQUYlQjclRTYlQjElODIlRUYlQkMlOUYlMjIlN0QlNUQlMkMlMjJ0eXBlJTIyJTNBJTIyaDIlMjIlMkMlMjJpZCUyMiUzQSUyMl9LVHBUNyUyMiU3RCUyQyU3QiUyMmNoaWxkcmVuJTIyJTNBJTVCJTdCJTIydGV4dCUyMiUzQSUyMiVFNiU4MyU4NSVFNSU4NiVCNSUyMDElRUYlQkMlOUElRTUlOEQlOEYlRTQlQkQlOUMlRTglODAlODUlRUYlQkMlODhDb2xsYWJvcmF0b3IlRUYlQkMlODklRTclOUIlQjQlRTYlOEUlQTUlMjBwdXNoJTIyJTdEJTVEJTJDJTIydHlwZSUyMiUzQSUyMmgzJTIyJTJDJTIyaWQlMjIlM0ElMjJZNkY4dXolMjIlN0QlMkMlN0IlMjJjaGlsZHJlbiUyMiUzQSU1QiU3QiUyMmJvbGQlMjIlM0F0cnVlJTJDJTIydGV4dCUyMiUzQSUyMiVFOCVCRiU5OSVFNiU5OCVBRiVFNiU4OCVBQSVFNSU5QiVCRSVFOSU4NyU4QyVFNSVCMSU5NSVFNyVBNCVCQSVFNyU5QSU4NCVFNSU5QyVCQSVFNiU5OSVBRiUyMiU3RCUyQyU3QiUyMnRleHQlMjIlM0ElMjIlRTMlODAlODIlRTQlQkIlOTMlRTUlQkElOTMlRTYlODklODAlRTYlOUMlODklRTglODAlODUlRTUlOUMlQTglMjBTZXR0aW5ncyUyMCVFMiU4NiU5MiUyMENvbGxhYm9yYXRvcnMlMjAlRTklODclOEMlRTYlOEElOEElRTYlOUYlOTAlRTQlQkElQkElRTUlOEElQTAlRTQlQjglQkElMjBDb2xsYWJvcmF0b3IlRUYlQkMlOEMlRTglQTIlQUIlRTUlOEElQTAlRTclOUElODQlRTQlQkElQkElRTUlQjAlQjElRTglOEUlQjclRTUlQkUlOTclRTQlQkElODYlMjIlN0QlMkMlN0IlMjJib2xkJTIyJTNBdHJ1ZSUyQyUyMnRleHQlMjIlM0ElMjIlRTclOUIlQjQlRTYlOEUlQTUlMjBwdXNoJTIwJUU2JTlEJTgzJUU5JTk5JTkwJTIyJTdEJTJDJTdCJTIydGV4dCUyMiUzQSUyMiVFMyU4MCU4MiUyMiU3RCU1RCUyQyUyMnR5cGUlMjIlM0ElMjJwJTIyJTJDJTIyaWQlMjIlM0ElMjJBVC1mamwlMjIlN0QlMkMlN0IlMjJjaGlsZHJlbiUyMiUzQSU1QiU3QiUyMnRleHQlMjIlM0ElMjIlRTQlQjglOEQlRTklOUMlODAlRTglQTYlODElMjBmb3JrJTIyJTdEJTVEJTJDJTIydHlwZSUyMiUzQSUyMnAlMjIlMkMlMjJpbmRlbnQlMjIlM0ExJTJDJTIybGlzdFN0eWxlVHlwZSUyMiUzQSUyMmRpc2MlMjIlMkMlMjJpZCUyMiUzQSUyMmlrNnZkaSUyMiU3RCUyQyU3QiUyMmNoaWxkcmVuJTIyJTNBJTVCJTdCJTIydGV4dCUyMiUzQSUyMiVFNCVCOCU4RCVFOSU5QyU4MCVFOCVBNiU4MSVFOCVCNSVCMCUyMFBSJTIwJUU2JUI1JTgxJUU3JUE4JThCJTIyJTdEJTVEJTJDJTIydHlwZSUyMiUzQSUyMnAlMjIlMkMlMjJpbmRlbnQlMjIlM0ExJTJDJTIybGlzdFN0eWxlVHlwZSUyMiUzQSUyMmRpc2MlMjIlMkMlMjJpZCUyMiUzQSUyMmFrbWZFZSUyMiU3RCUyQyU3QiUyMmNoaWxkcmVuJTIyJTNBJTVCJTdCJTIydGV4dCUyMiUzQSUyMiVFNiU5NCVCOSVFNSVBRSU4QyVFNCVCQiVBMyVFNyVBMCU4MSVFNyU5QiVCNCVFNiU4RSVBNSUyMCUyMiU3RCUyQyU3QiUyMmNvZGUlMjIlM0F0cnVlJTJDJTIydGV4dCUyMiUzQSUyMmdpdCUyMHB1c2glMjIlN0QlMkMlN0IlMjJ0ZXh0JTIyJTNBJTIyJTIwJUU1JTg4JUIwJUU0JUI4JUJCJUU0JUJCJTkzJUU1JUJBJTkzJTIyJTdEJTVEJTJDJTIydHlwZSUyMiUzQSUyMnAlMjIlMkMlMjJpbmRlbnQlMjIlM0ExJTJDJTIybGlzdFN0eWxlVHlwZSUyMiUzQSUyMmRpc2MlMjIlMkMlMjJpZCUyMiUzQSUyMnhXMl9EYyUyMiU3RCUyQyU3QiUyMmNoaWxkcmVuJTIyJTNBJTVCJTdCJTIydGV4dCUyMiUzQSUyMiVFOSU4MCU4MiVFNSU5MCU4OCU1QyUyMiVFNSVCMCU4RiVFNSU5QiVBMiVFOSU5OCU5RiVFMyU4MCU4MSVFNSU4NiU4NSVFOSU4MyVBOCVFOSVBMSVCOSVFNyU5QiVBRSVFMyU4MCU4MSVFNSU4RiVBRiVFNCVCRiVBMSVFNiU4OCU5MCVFNSU5MSU5OCU1QyUyMiVFNyU5QSU4NCVFNSU4RCU4RiVFNCVCRCU5QyVFNiVBOCVBMSVFNSVCQyU4RiUyMiU3RCU1RCUyQyUyMnR5cGUlMjIlM0ElMjJwJTIyJTJDJTIyaW5kZW50JTIyJTNBMSUyQyUyMmxpc3RTdHlsZVR5cGUlMjIlM0ElMjJkaXNjJTIyJTJDJTIyaWQlMjIlM0ElMjJDLTEwNmUlMjIlN0QlNUQ=&quot; data-fragment-from=&quot;ima&quot;&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;什么情况不需要 PR 请求？&lt;/font&gt;&lt;/h2&gt;&lt;h3&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;情况 1：协作者（Collaborator）直接 push&lt;/font&gt;&lt;/h3&gt;&lt;p&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;strong&gt;这是截图里展示的场景&lt;/strong&gt;。仓库所有者在 Settings → Collaborators 里把某人加为 Collaborator，被加的人就获得了&lt;strong&gt;直接 push 权限&lt;/strong&gt;。&lt;/font&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;不需要 fork&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;不需要走 PR 流程&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;改完代码直接 &lt;code&gt;git push&lt;/code&gt; 到主仓库&lt;/font&gt;&lt;/li&gt;&lt;li&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;适合&quot;小团队、内部项目、可信成员&quot;的协作模式&lt;/font&gt;&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h3 data-slate-fragment=&quot;JTVCJTdCJTIyY2hpbGRyZW4lMjIlM0ElNUIlN0IlMjJ0ZXh0JTIyJTNBJTIyJUU0JUJCJTkzJUU1JUJBJTkzJUU2JTg5JTgwJUU2JTlDJTg5JUU4JTgwJTg1JTIwJTJGJTIwJUU3JUFFJUExJUU3JTkwJTg2JUU1JTkxJTk4JUVGJUJDJTg4T3duZXIlMjAlMkYlMjBBZG1pbiVFRiVCQyU4OSUyMiU3RCU1RCUyQyUyMnR5cGUlMjIlM0ElMjJoMyUyMiUyQyUyMmlkJTIyJTNBJTIyUGVnSTBPJTIyJTdEJTJDJTdCJTIyY2hpbGRyZW4lMjIlM0ElNUIlN0IlMjJ0ZXh0JTIyJTNBJTIyJUU0JUJCJTkzJUU1JUJBJTkzJUU3JTlBJTg0JTIwT3duZXIlMjAlRTUlQTQlQTklRTclODQlQjYlRTYlOEIlQTUlRTYlOUMlODklRTYlODklODAlRTYlOUMlODklRTYlOUQlODMlRTklOTklOTAlRUYlQkMlOEMlRTUlOEMlODUlRTYlOEIlQUMlRTclOUIlQjQlRTYlOEUlQTUlMjBwdXNoJTIwJUU1JTg4JUIwJUU5JUJCJTk4JUU4JUFFJUE0JUU1JTg4JTg2JUU2JTk0JUFGJUUzJTgwJTgxZm9yY2UlMjBwdXNoJUUzJTgwJTgxJUU1JTg4JUEwJUU5JTk5JUE0JUU1JTg4JTg2JUU2JTk0JUFGJUU3JUFEJTg5JUUzJTgwJTgyJTIyJTdEJTJDJTdCJTIyYm9sZCUyMiUzQXRydWUlMkMlMjJ0ZXh0JTIyJTNBJTIyT3duZXIlMjAlRTYlOTQlQjklRTglODclQUElRTUlQjclQjElRTclOUElODQlRTklQTElQjklRTclOUIlQUUlRTQlQjglOEQlRTklOUMlODAlRTglQTYlODElRTglQjUlQjAlMjBQUiUyMiU3RCUyQyU3QiUyMnRleHQlMjIlM0ElMjIlRTMlODAlODIlMjIlN0QlNUQlMkMlMjJ0eXBlJTIyJTNBJTIycCUyMiUyQyUyMmlkJTIyJTNBJTIyb25yQUxDJTIyJTdEJTVE&quot; data-fragment-from=&quot;ima&quot;&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-weight: normal;&quot;&gt;情况 2：&lt;/span&gt;仓库所有者 / 管理员（Owner / Admin）&lt;/font&gt;&lt;/h3&gt;&lt;p&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;仓库的 Owner 天然拥有所有权限，包括直接 push 到默认分支、force push、删除分支等。&lt;strong&gt;Owner 改自己的项目不需要走 PR&lt;/strong&gt;。&lt;/font&gt;&lt;/p&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="300" width="640" x="940" y="1680" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="zny2mhkfqe6pEUCHpuYK" name="非对称加密">
+    <mxGraphModel dx="1414" dy="786" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="330" width="120" x="210" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="公钥（电子锁大门）" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="签名（你设计的大门密码）" vertex="1">
+          <mxGeometry height="60" width="170" x="350" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="电子锁大门" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="gitee服务器" vertex="1">
+          <mxGeometry height="40" width="130" x="200" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="330" width="180" x="545" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="你的电脑" vertex="1">
+          <mxGeometry height="30" width="60" x="545" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="（私钥）你家电子锁的密码系统" vertex="1">
+          <mxGeometry height="60" width="180" x="545" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="公钥（电子锁）" vertex="1">
+          <mxGeometry height="60" width="120" x="310" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="（私钥）你家电子锁的密码系统" vertex="1">
+          <mxGeometry height="60" width="180" x="470" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-12" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="330" y="630" as="sourcePoint" />
+            <mxPoint x="540" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="只传输签名" vertex="1">
+          <mxGeometry height="30" width="100" x="388" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="SSH（公私钥）模式" vertex="1">
+          <mxGeometry height="30" width="140" x="370" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;&lt;h3 style=&quot;font: 400 16px / 24px ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;HTTPS 模式&lt;/h3&gt;&lt;/div&gt;&lt;div style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; font-size: 16px; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;&lt;div style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;每次 push，你把&lt;span style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;账号 + 密码 /token&lt;/span&gt;传给服务器。&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="420" x="280" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="非对称加密" vertex="1">
+          <mxGeometry height="20" width="140" x="380" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="简单的原理很简单" vertex="1">
+          <mxGeometry height="20" width="120" x="640" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="21+35=56" vertex="1">
+          <mxGeometry height="30" width="60" x="725" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="56=?" vertex="1">
+          <mxGeometry height="30" width="60" x="720" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="7_UtUJGGBtEQxk9-T4p0-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="密码学" vertex="1">
+          <mxGeometry height="30" width="60" x="650" y="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="enterprise-flow" name="02 企业 Git 开发流程">
+    <mxGraphModel dx="1571" dy="873" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#172B4D;spacingLeft=4;" value="企业 Git 协作与发布流程" vertex="1">
+          <mxGeometry height="44" width="720" x="50" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#5E6C84;spacingLeft=4;" value="Feature Branch + Pull/Merge Request + CI/CD（适用于 GitHub / GitLab / Gitee）" vertex="1">
+          <mxGeometry height="28" width="760" x="50" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-main" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=12;" value="main：生产基线" vertex="1">
+          <mxGeometry height="32" width="135" x="1000" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-feature" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=12;" value="feature/*：功能分支" vertex="1">
+          <mxGeometry height="32" width="150" x="1145" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-hotfix" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#FFEBEE;strokeColor=#C62828;fontColor=#B71C1C;fontSize=12;" value="hotfix/*：紧急修复" vertex="1">
+          <mxGeometry height="32" width="150" x="1305" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="band-standard" parent="1" style="swimlane;html=1;horizontal=1;startSize=34;rounded=0;fillColor=#F7F9FC;swimlaneFillColor=#FFFFFF;strokeColor=#C7D1E0;fontColor=#172B4D;fontSize=14;fontStyle=1;align=left;spacingLeft=12;" value="标准开发流程" vertex="1">
+          <mxGeometry height="395" width="1500" x="50" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="band-standard" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=13;fontStyle=1;" value="需求 / 缺陷" vertex="1">
+          <mxGeometry height="62" width="110" x="25" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;" value="创建 Issue&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;负责人 / 验收标准&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="130" x="165" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;" value="同步 main&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;pull / rebase&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="125" x="325" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=13;fontStyle=1;" value="创建 feature/*&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#1B5E20&quot;&gt;一项任务一个分支&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="140" x="480" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;" value="编码 + 本地验证&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;小步 commit&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="140" x="650" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;" value="push + 提交 PR/MR&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;关联 Issue / 描述风险&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="150" x="820" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="band-standard" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=12;fontStyle=1;" value="CI 通过？&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#7A4E00&quot;&gt;测试 / 扫描 / 构建&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="1005" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="s8" parent="band-standard" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=12;fontStyle=1;" value="评审通过？&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#7A4E00&quot;&gt;至少 1 名 Reviewer&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="1160" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="s9" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=13;fontStyle=1;" value="合并 main&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#0D47A1&quot;&gt;Squash / Merge&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="140" x="1320" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="s10" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#EDE7F6;strokeColor=#5E35B1;fontColor=#4527A0;fontSize=13;" value="部署测试环境" vertex="1">
+          <mxGeometry height="58" width="140" x="1320" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="s11" parent="band-standard" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=12;fontStyle=1;" value="验收通过？&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#7A4E00&quot;&gt;QA / 产品&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="1160" y="219" as="geometry" />
+        </mxCell>
+        <mxCell id="s12" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;" value="发布审批&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;变更窗口 / 回滚方案&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="145" x="980" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="s13" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;" value="打 Tag / Release&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;语义化版本 vX.Y.Z&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="145" x="805" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="s14" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=13;fontStyle=1;" value="CD 部署生产" vertex="1">
+          <mxGeometry height="58" width="135" x="640" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="s15" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;" value="监控 + 验证&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;指标 / 日志 / 告警&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="135" x="475" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="s16" parent="band-standard" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=13;fontStyle=1;" value="发布完成" vertex="1">
+          <mxGeometry height="58" width="115" x="320" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="fixloop" parent="band-standard" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;dashed=1;fillColor=#FFF4E5;strokeColor=#F57C00;fontColor=#7A4E00;fontSize=11;" value="修复后重新 push" vertex="1">
+          <mxGeometry height="34" width="125" x="835" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="band-standard" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="band-standard" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="band-standard" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e45" edge="1" parent="band-standard" source="s4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e56" edge="1" parent="band-standard" source="s5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e67" edge="1" parent="band-standard" source="s6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e78" edge="1" parent="band-standard" source="s7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontStyle=1;" target="s8" value="是">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e89" edge="1" parent="band-standard" source="s8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontStyle=1;" target="s9" value="是">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e910" edge="1" parent="band-standard" source="s9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1011" edge="1" parent="band-standard" source="s10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1112" edge="1" parent="band-standard" source="s11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontStyle=1;" target="s12" value="是">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1213" edge="1" parent="band-standard" source="s12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1314" edge="1" parent="band-standard" source="s13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1415" edge="1" parent="band-standard" source="s14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e1516" edge="1" parent="band-standard" source="s15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="s16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eci-no" edge="1" parent="band-standard" source="s7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#C62828;strokeWidth=2;fontColor=#B71C1C;fontStyle=1;" target="fixloop" value="否">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ereview-no" edge="1" parent="band-standard" source="s8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#C62828;strokeWidth=2;fontColor=#B71C1C;fontStyle=1;" target="fixloop" value="否">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eqa-no" edge="1" parent="band-standard" source="s11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#C62828;strokeWidth=2;fontColor=#B71C1C;fontStyle=1;" target="fixloop" value="否">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="efix-back" edge="1" parent="band-standard" source="fixloop" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#F57C00;strokeWidth=2;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" target="s5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="band-hotfix" parent="1" style="swimlane;html=1;horizontal=1;startSize=34;rounded=0;fillColor=#FFF8F8;swimlaneFillColor=#FFFFFF;strokeColor=#E2B8B8;fontColor=#8E1B1B;fontSize=14;fontStyle=1;align=left;spacingLeft=12;" value="生产紧急修复（Hotfix）" vertex="1">
+          <mxGeometry height="155" width="1500" x="50" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" parent="band-hotfix" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;fontColor=#B71C1C;fontSize=12;fontStyle=1;" value="生产故障" vertex="1">
+          <mxGeometry height="55" width="105" x="28" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" parent="band-hotfix" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFEBEE;strokeColor=#C62828;fontColor=#B71C1C;fontSize=12;" value="从 main 创建&lt;br&gt;&lt;b&gt;hotfix/*&lt;/b&gt;" vertex="1">
+          <mxGeometry height="68" width="135" x="180" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" parent="band-hotfix" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=12;" value="修复 + 测试&lt;br&gt;push + PR/MR" vertex="1">
+          <mxGeometry height="68" width="135" x="365" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" parent="band-hotfix" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#F57C00;fontColor=#7A4E00;fontSize=11;fontStyle=1;" value="CI + 快速评审" vertex="1">
+          <mxGeometry height="80" width="115" x="555" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="h5" parent="band-hotfix" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#FFEBEE;strokeColor=#C62828;fontColor=#B71C1C;fontSize=12;fontStyle=1;" value="合并 main&lt;br&gt;打补丁 Tag" vertex="1">
+          <mxGeometry height="68" width="135" x="725" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="h6" parent="band-hotfix" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=12;fontStyle=1;" value="部署生产&lt;br&gt;重点监控" vertex="1">
+          <mxGeometry height="68" width="135" x="915" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="h7" parent="band-hotfix" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=12;fontStyle=1;" value="回合并 develop /&lt;br&gt;当前开发分支" vertex="1">
+          <mxGeometry height="68" width="155" x="1105" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="h8" parent="band-hotfix" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7A869A;fontColor=#172B4D;fontSize=12;fontStyle=1;" value="复盘 + 补自动化测试" vertex="1">
+          <mxGeometry height="58" width="155" x="1315" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="he12" edge="1" parent="band-hotfix" source="h1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#C62828;strokeWidth=2;" target="h2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="he23" edge="1" parent="band-hotfix" source="h2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#C62828;strokeWidth=2;" target="h3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="he34" edge="1" parent="band-hotfix" source="h3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#C62828;strokeWidth=2;" target="h4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="he45" edge="1" parent="band-hotfix" source="h4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;" target="h5" value="通过">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="he56" edge="1" parent="band-hotfix" source="h5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#C62828;strokeWidth=2;" target="h6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="he67" edge="1" parent="band-hotfix" source="h6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#C62828;strokeWidth=2;" target="h7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="he78" edge="1" parent="band-hotfix" source="h7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="h8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="policy-title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#172B4D;" value="企业治理基线" vertex="1">
+          <mxGeometry height="30" width="180" x="55" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;align=left;spacingLeft=12;" value="① main 禁止直接 push&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;开启分支保护与权限控制&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="275" x="50" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;align=left;spacingLeft=12;" value="② 所有变更必须 PR/MR&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;至少 1 人评审，作者不得自批&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="275" x="350" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;align=left;spacingLeft=12;" value="③ CI 必须全绿&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;单测、Lint、SAST、依赖与密钥扫描&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="275" x="650" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;align=left;spacingLeft=12;" value="④ Commit 可追溯&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;规范消息、关联 Issue、禁止提交密钥&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="275" x="950" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;align=left;spacingLeft=12;" value="⑤ 发布可回滚&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;Tag 不可变、制品留存、回滚预案&lt;/font&gt;" vertex="1">
+          <mxGeometry height="78" width="300" x="1250" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#90CAF9;fontColor=#0D47A1;fontSize=13;align=left;spacingLeft=14;" value="推荐默认：短生命周期分支（1–3 天） · 小 PR（≤ 400 行变更） · Conventional Commits · 自动删除已合并分支" vertex="1">
+          <mxGeometry height="55" width="1500" x="50" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="footer1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=12;fontColor=#5E6C84;" value="说明：团队规模较小时可省略 develop/release 分支，直接采用 main + feature/* + hotfix/* 的 Trunk-Based 轻量模式。" vertex="1">
+          <mxGeometry height="28" width="1300" x="55" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="wa_oLb9PfjBG3cCd6luX-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(255, 51, 51); font-size: 25px;&quot;&gt;&lt;span style=&quot;font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-stretch: normal; font-family: ui-sans-serif, system-ui, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;, &amp;quot;Noto Color Emoji&amp;quot;; line-height: 24px; flex: 0 1 auto; flex-direction: row; justify-content: normal; align-items: normal; padding: 0px; margin: 0px; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0);&quot;&gt;团队记住一点：永远不要在 main 分支写业务代码&lt;/span&gt;，main 只用来同步别人的代码。所有新功能写在自己新建 feature 分支。&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="1430" x="50" y="1010" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="git-intro" name="03 Git 核心与常用命令">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="g0" />
+        <mxCell id="g1" parent="g0" />
+        <mxCell id="gtitle" value="Git 核心介绍：代码如何流转" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="25" width="720" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="gsubtitle" value="Git 是分布式版本控制系统：每位开发者本地都有完整仓库，可记录历史、创建分支并安全协作。" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;fontColor=#5E6C84;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="68" width="1150" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="area-title" value="一、四个工作区域" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="120" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="工作区&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;Working Directory&lt;br&gt;正在编辑的文件&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#7A869A;strokeWidth=2;fontColor=#172B4D;fontSize=16;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="70" y="175" width="250" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="暂存区&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;Staging Area / Index&lt;br&gt;准备进入下一次提交&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=16;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="450" y="175" width="250" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="本地仓库&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;Local Repository&lt;br&gt;提交历史、分支与 Tag&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=16;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="830" y="175" width="250" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="远程仓库&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;GitHub / GitLab / Gitee&lt;br&gt;团队共享与权限治理&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=16;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="1210" y="175" width="250" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ae12" value="git add" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontStyle=1;fontSize=12;" edge="1" parent="g1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae23" value="git commit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontStyle=1;fontSize=12;" edge="1" parent="g1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae34" value="git push" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontStyle=1;fontSize=12;" edge="1" parent="g1" source="a3" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ae43" value="git fetch / pull" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=12;exitX=0;exitY=0.8;entryX=1;entryY=0.8;" edge="1" parent="g1" source="a4" target="a3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1145" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="concept-title" value="二、核心对象" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="355" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="Commit（提交）&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;一次有意义的代码快照&lt;br&gt;包含作者、时间、说明和父提交&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="405" width="275" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="Branch（分支）&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;指向某个提交的轻量指针&lt;br&gt;用于隔离功能、修复与实验&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#81C784;fontColor=#1B5E20;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="355" y="405" width="275" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="Merge / Rebase&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;整合不同分支的修改&lt;br&gt;共享分支谨慎使用 rebase&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#FFB74D;fontColor=#7A4E00;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="660" y="405" width="275" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="Tag（标签）&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;给关键提交一个固定名称&lt;br&gt;常用于标记发布版本&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EDE7F6;strokeColor=#9575CD;fontColor=#4527A0;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="965" y="405" width="275" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="PR / MR&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;不是 Git 命令，而是协作平台能力&lt;br&gt;承载评审、讨论与自动检查&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;fontColor=#0D47A1;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="1270" y="405" width="280" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="branch-title" value="三、企业常见分支职责" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="575" width="350" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bmain" value="main&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;随时可发布 / 生产基线&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="625" width="260" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="bfeature" value="feature/*&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;新功能或普通任务，完成即删除&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="335" y="625" width="260" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="brelease" value="release/*（可选）&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;版本冻结、验收与发布准备&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EDE7F6;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="620" y="625" width="260" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="bhotfix" value="hotfix/*&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;从 main 切出，处理生产故障&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;fontColor=#B71C1C;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="905" y="625" width="260" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="bdevelop" value="develop（可选）&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Git Flow 集成分支；小团队可省略&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=15;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="1190" y="625" width="310" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="cmd-title" value="四、一次开发的最小命令链" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="755" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cmd1" value="git pull --rebase" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="815" width="200" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cmd2" value="git switch -c feature/xxx" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" vertex="1" parent="g1">
+          <mxGeometry x="290" y="815" width="250" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cmd3" value="git add ." style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" vertex="1" parent="g1">
+          <mxGeometry x="580" y="815" width="150" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cmd4" value="git commit -m &amp;quot;feat: ...&amp;quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" vertex="1" parent="g1">
+          <mxGeometry x="770" y="815" width="270" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cmd5" value="git push -u origin feature/xxx" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" vertex="1" parent="g1">
+          <mxGeometry x="1080" y="815" width="310" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="cmd6" value="创建 PR / MR" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#1976D2;strokeColor=#1976D2;fontColor=#FFFFFF;fontSize=13;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="1430" y="815" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="ce12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="g1" source="cmd1" target="cmd2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="g1" source="cmd2" target="cmd3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="g1" source="cmd3" target="cmd4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="g1" source="cmd4" target="cmd5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ce56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="g1" source="cmd5" target="cmd6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gnote" value="记住：Git 管理的是“提交历史”，PR/MR 管理的是“团队协作与准入”。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=14;fontStyle=1;" vertex="1" parent="g1">
+          <mxGeometry x="50" y="905" width="1500" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="local-remote-branches" name="04 本地分支与远程分支">
+    <mxGraphModel dx="1768" dy="983" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="br0" />
+        <mxCell id="br1" parent="br0" />
+        <mxCell id="br-title" parent="br1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=28;fontStyle=1;fontColor=#172B4D;" value="本地分支、远程跟踪分支与远程分支" vertex="1">
+          <mxGeometry height="44" width="1050" x="50" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="br-subtitle" parent="br1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontColor=#5E6C84;" value="分支本质上是指向某个 Commit 的可移动指针；本地与远程不会自动实时同步，需要通过 fetch、pull、push 明确交换提交与引用。" vertex="1">
+          <mxGeometry height="30" width="1450" x="50" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="br-key" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=15;align=left;spacingLeft=16;" value="最容易混淆：&lt;b&gt;origin/main 也在本地&lt;/b&gt;。它是“上次同步时远程 main 的位置快照”，并不是每次查看都会实时连接服务器。" vertex="1">
+          <mxGeometry height="58" width="1500" x="50" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="br-local" parent="br1" style="swimlane;html=1;horizontal=1;startSize=36;rounded=0;fillColor=#E8F5E9;swimlaneFillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=15;fontStyle=1;align=left;spacingLeft=12;" value="① 本地分支" vertex="1">
+          <mxGeometry height="255" width="440" x="50" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="br-local-main" parent="br-local" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=16;fontStyle=1;" value="main" vertex="1">
+          <mxGeometry height="48" width="120" x="25" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="br-local-feature" parent="br-local" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=15;fontStyle=1;" value="feature/order" vertex="1">
+          <mxGeometry height="48" width="160" x="165" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="br-head" parent="br-local" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" value="HEAD → 当前分支" vertex="1">
+          <mxGeometry height="48" width="75" x="345" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="br-local-desc" parent="br-local" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#F7F9FC;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=12;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" value="存储位置：&lt;b&gt;refs/heads/*&lt;/b&gt;&lt;br&gt;&lt;br&gt;• commit 后，当前本地分支向前移动&lt;br&gt;• 可 switch、merge、rebase、删除&lt;br&gt;• 新建本地分支时，远程不会自动出现" vertex="1">
+          <mxGeometry height="98" width="395" x="25" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="br-tracking" parent="br1" style="swimlane;html=1;horizontal=1;startSize=36;rounded=0;fillColor=#EDE7F6;swimlaneFillColor=#FFFFFF;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontSize=15;fontStyle=1;align=left;spacingLeft=12;" value="② 远程跟踪分支（仍在本地）" vertex="1">
+          <mxGeometry height="255" width="440" x="580" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="br-track-main" parent="br-tracking" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#EDE7F6;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontSize=15;fontStyle=1;" value="origin/main" vertex="1">
+          <mxGeometry height="48" width="160" x="35" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="br-track-feature" parent="br-tracking" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#EDE7F6;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontSize=14;fontStyle=1;" value="origin/feature/order" vertex="1">
+          <mxGeometry height="48" width="190" x="215" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="br-track-desc" parent="br-tracking" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#F7F9FC;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=12;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" value="存储位置：&lt;b&gt;refs/remotes/origin/*&lt;/b&gt;&lt;br&gt;&lt;br&gt;• 记录最近一次同步看到的远程位置&lt;br&gt;• 通常不要直接在它上面开发或 commit&lt;br&gt;• fetch / pull 后更新；可用于比较 ahead / behind" vertex="1">
+          <mxGeometry height="98" width="370" x="35" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="br-remote" parent="br1" style="swimlane;html=1;horizontal=1;startSize=36;rounded=0;fillColor=#E3F2FD;swimlaneFillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=15;fontStyle=1;align=left;spacingLeft=12;" value="③ 远程仓库中的真实分支" vertex="1">
+          <mxGeometry height="255" width="440" x="1110" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="br-remote-main" parent="br-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=16;fontStyle=1;" value="main" vertex="1">
+          <mxGeometry height="48" width="135" x="45" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="br-remote-feature" parent="br-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=15;fontStyle=1;" value="feature/order" vertex="1">
+          <mxGeometry height="48" width="185" x="205" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="br-remote-desc" parent="br-remote" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#F7F9FC;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=12;align=left;verticalAlign=top;spacingTop=10;spacingLeft=12;" value="位于 GitHub / Gitee / GitLab 服务器&lt;br&gt;&lt;br&gt;• 团队成员共同访问&lt;br&gt;• push 或 PR/MR 合并后向前移动&lt;br&gt;• 可受分支保护、权限和 CI 检查约束" vertex="1">
+          <mxGeometry height="98" width="345" x="45" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="br-fetch" edge="1" parent="br1" source="br-remote" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#5E35B1;strokeWidth=3;fontColor=#4527A0;fontSize=12;fontStyle=1;exitX=0;exitY=0.25;entryX=1;entryY=0.25;" target="br-tracking" value="git fetch origin&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;远程 → 本地 origin/*&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1065" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="br-integrate" edge="1" parent="br1" source="br-tracking" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=3;fontColor=#1B5E20;fontSize=12;fontStyle=1;exitX=0;exitY=0.75;entryX=1;entryY=0.75;" target="br-local" value="merge / rebase&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;origin/main → 本地 main&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="485" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="br-push" edge="1" parent="br1" source="br-local" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=3;fontColor=#0D47A1;fontSize=12;fontStyle=1;exitX=1;exitY=1;entryX=0;entryY=1;" target="br-remote" value="git push -u origin feature/order&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;本地分支 → 创建/更新远程分支，并设置 upstream&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="535" y="500" />
+              <mxPoint x="1065" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="br-life-title" parent="br1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" value="一个 feature 分支的完整生命周期" vertex="1">
+          <mxGeometry height="32" width="460" x="50" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="br-step1" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;fontColor=#0D47A1;fontSize=13;" value="1&lt;br&gt;&lt;b&gt;clone&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;本地 main 跟踪 origin/main&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="220" x="50" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="br-step2" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#81C784;fontColor=#1B5E20;fontSize=13;" value="2&lt;br&gt;&lt;b&gt;switch -c feature/order&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;此时只有本地分支&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="230" x="300" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="br-step3" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#81C784;fontColor=#1B5E20;fontSize=13;" value="3&lt;br&gt;&lt;b&gt;commit&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;本地 feature 向前移动，远程不变&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="230" x="560" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="br-step4" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;fontColor=#0D47A1;fontSize=13;" value="4&lt;br&gt;&lt;b&gt;push -u&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;创建远程分支并建立跟踪关系&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="230" x="820" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="br-step5" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#FFB74D;fontColor=#7A4E00;fontSize=13;" value="5&lt;br&gt;&lt;b&gt;PR/MR 合并&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;远程 main 更新；本地仍可能是旧状态&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="230" x="1080" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="br-step6" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#AAB7C4;fontColor=#172B4D;fontSize=13;" value="6&lt;br&gt;&lt;b&gt;fetch --prune + 删除本地分支&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;清理远程跟踪引用与本地分支&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="210" x="1340" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="br-se12" edge="1" parent="br1" source="br-step1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="br-step2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="br-se23" edge="1" parent="br1" source="br-step2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="br-step3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="br-se34" edge="1" parent="br1" source="br-step3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="br-step4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="br-se45" edge="1" parent="br1" source="br-step4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="br-step5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="br-se56" edge="1" parent="br1" source="br-step5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" target="br-step6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="br-cmd-title" parent="br1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" value="常用命令：看清当前跟踪关系" vertex="1">
+          <mxGeometry height="32" width="460" x="50" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="br-cmd1" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" value="git branch -vv&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#B0BEC5&quot;&gt;查看本地分支、upstream、ahead / behind&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="350" x="50" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="br-cmd2" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" value="git branch -r&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#B0BEC5&quot;&gt;查看本地保存的远程跟踪分支&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="350" x="425" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="br-cmd3" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" value="git fetch origin --prune&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#B0BEC5&quot;&gt;更新 origin/* 并清理远程已删除的引用&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="350" x="800" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="br-cmd4" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=4;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" value="git push origin --delete feature/order&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#B0BEC5&quot;&gt;删除远程分支；不会自动删除本地分支&lt;/font&gt;" vertex="1">
+          <mxGeometry height="64" width="375" x="1175" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="br-pull-note" parent="br1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;fontColor=#0D47A1;fontSize=13;fontStyle=1;align=left;spacingLeft=15;" value="git pull = git fetch + git merge（或 rebase）。企业协作中常用 git pull --rebase 保持本地提交线性，但共享分支不要随意 rebase 后强推。" vertex="1">
+          <mxGeometry height="58" width="1500" x="50" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="br-footer" parent="br1" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=12;fontColor=#5E6C84;" value="删除是两件事：git branch -d feature/order 删除本地分支；git push origin --delete feature/order 删除远程分支。" vertex="1">
+          <mxGeometry height="28" width="1400" x="55" y="940" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="startup-overview" name="05 三种开局场景总览">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="so0" />
+        <mxCell id="so1" parent="so0" />
+        <mxCell id="so-title" value="Git 三种完整开局场景：先判断代码在哪里" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=28;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="so1">
+          <mxGeometry x="50" y="30" width="1100" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="so-sub" value="选择标准只有两个：本地是否已有代码？远程是否已有提交历史？" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=14;fontColor=#5E6C84;" vertex="1" parent="so1">
+          <mxGeometry x="50" y="76" width="1000" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="so-start" value="准备开始一个 Git 项目" style="ellipse;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=16;fontStyle=1;" vertex="1" parent="so1">
+          <mxGeometry x="650" y="135" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="so-q1" value="本地文件夹已经有代码？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=14;fontStyle=1;" vertex="1" parent="so1">
+          <mxGeometry x="650" y="250" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="so-a" value="场景 A&lt;br&gt;&lt;b&gt;本地代码先存在&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;本地无 Git → init → 首次提交 → 关联完全空远程&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=16;" vertex="1" parent="so1">
+          <mxGeometry x="80" y="440" width="410" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="so-q2" value="远程仓库已有团队代码？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=14;fontStyle=1;" vertex="1" parent="so1">
+          <mxGeometry x="650" y="420" width="300" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="so-b" value="场景 B&lt;br&gt;&lt;b&gt;先建新远程，再本地开发&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;推荐 clone；仅当远程完全空时才用 init + remote add&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=16;" vertex="1" parent="so1">
+          <mxGeometry x="580" y="620" width="440" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="so-c" value="场景 C&lt;br&gt;&lt;b&gt;克隆团队已有仓库&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;clone → 同步 main → feature 分支 → push → PR/MR&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EDE7F6;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontSize=16;" vertex="1" parent="so1">
+          <mxGeometry x="1090" y="440" width="410" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="so-e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="so1" source="so-start" target="so-q1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="so-ea" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontStyle=1;" edge="1" parent="so1" source="so-q1" target="so-a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="so-eq" value="否" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontStyle=1;" edge="1" parent="so1" source="so-q1" target="so-q2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="so-eb" value="否：新项目" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontStyle=1;" edge="1" parent="so1" source="so-q2" target="so-b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="so-ec" value="是：已有历史" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontStyle=1;" edge="1" parent="so1" source="so-q2" target="so-c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="so-table" value="&lt;b&gt;A 核心：init + 首次 push&lt;/b&gt;　　&lt;b&gt;B 核心：clone 新仓库&lt;/b&gt;　　&lt;b&gt;C 核心：feature 分支 + PR/MR&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontSize=15;" vertex="1" parent="so1">
+          <mxGeometry x="80" y="820" width="1420" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="so-note" value="判断“空仓库”时看提交历史：只要网页创建了 README、.gitignore 或 License，远程就已经不是完全空仓库。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFEBEE;strokeColor=#C62828;fontColor=#B71C1C;fontSize=13;fontStyle=1;align=left;spacingLeft=15;" vertex="1" parent="so1">
+          <mxGeometry x="80" y="910" width="1420" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="startup-a" name="06 场景A：本地代码关联空远程">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="sa0" />
+        <mxCell id="sa1" parent="sa0" />
+        <mxCell id="sa-title" value="场景 A：本地已经写好代码，后来才创建远程仓库" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=28;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="sa1">
+          <mxGeometry x="50" y="30" width="1250" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-state" value="初始状态：本地只有普通项目文件夹，没有 .git；远程仓库尚未创建。目标：保留本地代码历史，并将 main 发布到远程。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#64B5F6;fontColor=#0D47A1;fontSize=14;align=left;spacingLeft=15;" vertex="1" parent="sa1">
+          <mxGeometry x="50" y="95" width="1500" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-local-before" value="普通本地文件夹&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;已有大量代码&lt;br&gt;没有 .git、没有分支&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFFFFF;strokeColor=#7A869A;strokeWidth=2;fontColor=#172B4D;fontSize=16;fontStyle=1;" vertex="1" parent="sa1">
+          <mxGeometry x="50" y="220" width="230" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-init" value="cd 项目目录&lt;br&gt;&lt;b&gt;git init -b main&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;创建 .git 与本地 main&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=14;" vertex="1" parent="sa1">
+          <mxGeometry x="330" y="220" width="230" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-commit" value="git add .&lt;br&gt;&lt;b&gt;git commit -m &amp;quot;feat: 项目初始化&amp;quot;&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;提交进入本地 main&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontSize=14;" vertex="1" parent="sa1">
+          <mxGeometry x="610" y="220" width="280" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-remote" value="网页创建&lt;br&gt;&lt;b&gt;完全空远程仓库&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#B71C1C&quot;&gt;不要生成 README / License / .gitignore&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFEBEE;strokeColor=#C62828;fontColor=#B71C1C;fontSize=14;" vertex="1" parent="sa1">
+          <mxGeometry x="940" y="220" width="280" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-push" value="git remote add origin URL&lt;br&gt;&lt;b&gt;git push -u origin main&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;创建远程 main、origin/main 与 upstream&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=14;" vertex="1" parent="sa1">
+          <mxGeometry x="1270" y="220" width="280" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sa1" source="sa-local-before" target="sa-init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sa1" source="sa-init" target="sa-commit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-e34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sa1" source="sa-commit" target="sa-remote">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-e45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=3;" edge="1" parent="sa1" source="sa-remote" target="sa-push">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-result-title" value="完成后的分支关系" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=17;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="sa1">
+          <mxGeometry x="50" y="410" width="350" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-lmain" value="本地 main&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;HEAD → main&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=16;fontStyle=1;" vertex="1" parent="sa1">
+          <mxGeometry x="260" y="480" width="260" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-track" value="本地 origin/main&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;远程跟踪引用&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#EDE7F6;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontSize=16;fontStyle=1;" vertex="1" parent="sa1">
+          <mxGeometry x="670" y="480" width="260" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-rmain" value="远程 main&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;GitHub / Gitee / GitLab&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=16;fontStyle=1;" vertex="1" parent="sa1">
+          <mxGeometry x="1080" y="480" width="300" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-up" value="upstream" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#5E35B1;strokeWidth=2;fontColor=#4527A0;fontStyle=1;" edge="1" parent="sa1" source="sa-lmain" target="sa-track">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-snap" value="push / fetch 后对齐" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=block;startFill=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontStyle=1;" edge="1" parent="sa1" source="sa-track" target="sa-rmain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-pitfall" value="&lt;b&gt;误勾 README 后为什么 push 被拒绝？&lt;/b&gt;&lt;br&gt;本地首次提交与远程 README 提交没有共同祖先，形成两套独立历史。推荐：删除并重建空远程；若必须保留远程提交，可先备份，再执行 pull --allow-unrelated-histories、人工解决冲突、commit 后 push。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#F57C00;fontColor=#7A4E00;fontSize=13;align=left;verticalAlign=top;spacingTop=12;spacingLeft=15;" vertex="1" parent="sa1">
+          <mxGeometry x="50" y="630" width="1500" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-checks" value="提交前检查：先配置 .gitignore，避免 node_modules、构建产物、密钥和本地配置进入第一次提交。首次 push 后，后续通常只需 git push。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=13;fontStyle=1;align=left;spacingLeft=15;" vertex="1" parent="sa1">
+          <mxGeometry x="50" y="780" width="1500" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="sa-cmd" value="git init -b main　→　git add .　→　git commit　→　git remote add origin URL　→　git push -u origin main" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=14;" vertex="1" parent="sa1">
+          <mxGeometry x="50" y="890" width="1500" height="58" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="startup-b" name="07 场景B：先建远程再开发">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="sb0" />
+        <mxCell id="sb1" parent="sb0" />
+        <mxCell id="sb-title" value="场景 B：先在网页创建新远程仓库，再开始本地开发" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=28;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="sb1">
+          <mxGeometry x="50" y="30" width="1250" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="sb-choice" value="推荐优先选择 B-1：clone 会自动创建本地仓库、工作区、origin、远程跟踪分支和 upstream，分支关系最清晰。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=14;fontStyle=1;align=left;spacingLeft=15;" vertex="1" parent="sb1">
+          <mxGeometry x="50" y="95" width="1500" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="sb-b1" value="B-1 推荐：clone 新远程仓库" style="swimlane;html=1;horizontal=1;startSize=38;rounded=0;fillColor=#E8F5E9;swimlaneFillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="sb1">
+          <mxGeometry x="50" y="195" width="1500" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-web" value="网页创建新仓库&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#5E6C84&quot;&gt;可用 README 初始化 main&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#0D47A1;fontSize=14;" vertex="1" parent="sb-b1">
+          <mxGeometry x="30" y="75" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-clone" value="git clone URL&lt;br&gt;cd 项目目录" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=14;" vertex="1" parent="sb-b1">
+          <mxGeometry x="315" y="75" width="240" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-auto" value="自动获得&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#4527A0&quot;&gt;本地 main · origin/main&lt;br&gt;origin URL · upstream&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EDE7F6;strokeColor=#5E35B1;fontColor=#4527A0;fontSize=14;fontStyle=1;" vertex="1" parent="sb-b1">
+          <mxGeometry x="600" y="75" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-code" value="编写代码&lt;br&gt;git add .&lt;br&gt;git commit -m &amp;quot;feat: ...&amp;quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sb-b1">
+          <mxGeometry x="895" y="75" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-push" value="git push&lt;br&gt;&lt;font style=&quot;font-size:11px;color:#0D47A1&quot;&gt;沿 upstream 推送到远程 main&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontFamily=Courier New;fontSize=14;" vertex="1" parent="sb-b1">
+          <mxGeometry x="1210" y="75" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sb-b1" source="sb1-web" target="sb1-clone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sb-b1" source="sb1-clone" target="sb1-auto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-e34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sb-b1" source="sb1-auto" target="sb1-code">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-e45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=3;" edge="1" parent="sb-b1" source="sb1-code" target="sb1-push">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sb1-note" value="如果仓库真的是完全空的，clone 可能提示 empty repository；在克隆出的目录写代码并首次 commit/push 即可。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#F4F5F7;strokeColor=#C1C7D0;fontColor=#172B4D;fontSize=12;align=left;spacingLeft=12;" vertex="1" parent="sb-b1">
+          <mxGeometry x="30" y="205" width="1430" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sb-b2" value="B-2 备选：已有本地文件夹，不 clone" style="swimlane;html=1;horizontal=1;startSize=38;rounded=0;fillColor=#FFF4E5;swimlaneFillColor=#FFFFFF;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=16;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="sb1">
+          <mxGeometry x="50" y="525" width="1500" height="285" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-empty" value="确认远程完全空&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#B71C1C&quot;&gt;没有 README / License / .gitignore 提交&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFEBEE;strokeColor=#C62828;fontColor=#B71C1C;fontSize=14;" vertex="1" parent="sb-b2">
+          <mxGeometry x="35" y="75" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-init" value="git init -b main&lt;br&gt;git remote add origin URL" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sb-b2">
+          <mxGeometry x="350" y="75" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-commit" value="git add .&lt;br&gt;git commit -m &amp;quot;feat: 初始化&amp;quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sb-b2">
+          <mxGeometry x="695" y="75" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-push" value="git push -u origin main&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#0D47A1&quot;&gt;首次建立远程 main 与跟踪关系&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sb-b2">
+          <mxGeometry x="1040" y="75" width="390" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sb-b2" source="sb2-empty" target="sb2-init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sb-b2" source="sb2-init" target="sb2-commit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-e34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=3;" edge="1" parent="sb-b2" source="sb2-commit" target="sb2-push">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sb2-note" value="远程只要已有提交，优先 clone 后把本地文件复制进去再 commit；这样天然继承远程历史，不需要处理 unrelated histories。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=5;fillColor=#FFF4E5;strokeColor=#FFB74D;fontColor=#7A4E00;fontSize=12;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="sb-b2">
+          <mxGeometry x="35" y="205" width="1395" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="sb-footer" value="B-1 是默认选择；B-2 仅用于“远程完全空 + 本地已准备好目录”的情况，本质上与场景 A 的关联步骤相同。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontSize=14;fontStyle=1;align=left;spacingLeft=15;" vertex="1" parent="sb1">
+          <mxGeometry x="50" y="870" width="1500" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="startup-c" name="08 场景C：团队仓库分支协作">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="sc0" />
+        <mxCell id="sc1" parent="sc0" />
+        <mxCell id="sc-title" value="场景 C：克隆团队已有仓库，使用 feature 分支协作" style="text;html=1;strokeColor=none;fillColor=none;align=left;fontSize=28;fontStyle=1;fontColor=#172B4D;" vertex="1" parent="sc1">
+          <mxGeometry x="50" y="25" width="1250" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-rule" value="公司标准：main 只用于同步稳定代码；业务开发在 feature/*；所有变更通过 PR/MR、Review 和 CI 进入远程 main。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFEBEE;strokeColor=#C62828;fontColor=#B71C1C;fontSize=14;fontStyle=1;align=left;spacingLeft=15;" vertex="1" parent="sc1">
+          <mxGeometry x="50" y="88" width="1500" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-lane-local" value="开发者本地" style="swimlane;html=1;horizontal=1;startSize=36;rounded=0;fillColor=#E8F5E9;swimlaneFillColor=#FFFFFF;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=15;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="sc1">
+          <mxGeometry x="50" y="185" width="1500" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-clone" value="git clone URL&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;自动创建 origin、main、origin/main&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#0D47A1;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sc-lane-local">
+          <mxGeometry x="25" y="70" width="245" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-sync" value="git switch main&lt;br&gt;git pull --ff-only origin main&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;先让本地 main 对齐远程&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;fontColor=#0D47A1;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sc-lane-local">
+          <mxGeometry x="310" y="70" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-branch" value="git switch -c&lt;br&gt;&lt;b&gt;feature/user-manage&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#1B5E20&quot;&gt;基于最新 main 创建本地分支&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sc-lane-local">
+          <mxGeometry x="620" y="70" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-code" value="编码 → git status → git add .&lt;br&gt;git commit -m &amp;quot;feat: 用户管理&amp;quot;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;提交只推进本地 feature&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sc-lane-local">
+          <mxGeometry x="930" y="70" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-push" value="git push -u origin&lt;br&gt;feature/user-manage&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#0D47A1&quot;&gt;创建远程 feature 与 upstream&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontFamily=Courier New;fontSize=13;" vertex="1" parent="sc-lane-local">
+          <mxGeometry x="1270" y="70" width="205" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sc-lane-local" source="sc-clone" target="sc-sync">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-e23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sc-lane-local" source="sc-sync" target="sc-branch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-e34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sc-lane-local" source="sc-branch" target="sc-code">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-e45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1976D2;strokeWidth=3;" edge="1" parent="sc-lane-local" source="sc-code" target="sc-push">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-lane-remote" value="GitHub / Gitee / GitLab 远程平台" style="swimlane;html=1;horizontal=1;startSize=36;rounded=0;fillColor=#E3F2FD;swimlaneFillColor=#FFFFFF;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=15;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="sc1">
+          <mxGeometry x="50" y="470" width="1500" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-rfeature" value="远程&lt;br&gt;&lt;b&gt;feature/user-manage&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontSize=14;" vertex="1" parent="sc-lane-remote">
+          <mxGeometry x="60" y="70" width="240" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-pr" value="创建 PR / MR&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;源：feature/user-manage&lt;br&gt;目标：main&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=14;fontStyle=1;" vertex="1" parent="sc-lane-remote">
+          <mxGeometry x="370" y="60" width="260" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-review" value="Review + CI&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;有问题：本地同一 feature 修改、commit、push&lt;br&gt;PR/MR 自动更新，无需重建&lt;/font&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4E5;strokeColor=#F57C00;strokeWidth=2;fontColor=#7A4E00;fontSize=12;fontStyle=1;" vertex="1" parent="sc-lane-remote">
+          <mxGeometry x="700" y="45" width="300" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-rmain" value="服务器端合并到&lt;br&gt;&lt;b&gt;远程 main&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#0D47A1&quot;&gt;受分支保护，不直接 push&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#E3F2FD;strokeColor=#1976D2;strokeWidth=2;fontColor=#0D47A1;fontSize=14;" vertex="1" parent="sc-lane-remote">
+          <mxGeometry x="1070" y="60" width="260" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-clean" value="删除远程 feature&lt;br&gt;&lt;font style=&quot;font-size:10px;color:#5E6C84&quot;&gt;平台自动删除或手动删除&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#F4F5F7;strokeColor=#7A869A;fontColor=#172B4D;fontSize=13;fontStyle=1;" vertex="1" parent="sc-lane-remote">
+          <mxGeometry x="1380" y="70" width="95" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-re12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sc-lane-remote" source="sc-rfeature" target="sc-pr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-re23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sc-lane-remote" source="sc-pr" target="sc-review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-re34" value="通过" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#1B5E20;fontStyle=1;" edge="1" parent="sc-lane-remote" source="sc-review" target="sc-rmain">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-re45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#607D8B;strokeWidth=2;" edge="1" parent="sc-lane-remote" source="sc-rmain" target="sc-clean">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-update" value="开发中远程 main 有新提交：先确保工作区干净并 commit → git fetch origin → 在当前 feature 执行 git merge origin/main → 解决冲突 → git add . → git commit → git push" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#EDE7F6;strokeColor=#5E35B1;fontColor=#4527A0;fontSize=13;fontStyle=1;align=left;spacingLeft=15;" vertex="1" parent="sc1">
+          <mxGeometry x="50" y="725" width="1500" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-after" value="PR/MR 合并后本地收尾：git switch main → git pull --ff-only origin main → git branch -d feature/user-manage → git fetch origin --prune" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#263238;strokeColor=#263238;fontColor=#FFFFFF;fontFamily=Courier New;fontSize=13;align=left;spacingLeft=15;" vertex="1" parent="sc1">
+          <mxGeometry x="50" y="825" width="1500" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="sc-warning" value="不要在未 commit 的混乱工作区直接 pull/merge；如果暂时不适合提交，可先 git stash。已发布的共享 feature 若选择 rebase，需要谨慎使用 git push --force-with-lease。" style="rounded=1;whiteSpace=wrap;html=1;arcSize=6;fillColor=#FFF4E5;strokeColor=#F57C00;fontColor=#7A4E00;fontSize=12;align=left;spacingLeft=15;" vertex="1" parent="sc1">
+          <mxGeometry x="50" y="915" width="1500" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
